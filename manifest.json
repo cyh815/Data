@@ -1,0 +1,116 @@
+{
+  "project": "ChipCanvas AI",
+  "handoffDate": "2026-12-02",
+  "sourceOfTruth": {
+    "viewer": "src/ChipCanvas_AI_v1.5_ARLO_MIB_VersionSafe.html",
+    "parser": "src/hier_def_to_chipcanvas_fast_v1_9.py",
+    "wrapper": "src/make_chipcanvas_hier_json.sh"
+  },
+  "files": [
+    {
+      "path": "README_FIRST.md",
+      "size": 2357,
+      "sha256": "87ec1f1ec87a0c520097407402ad4235c3942b4a02a948ead843385c5273198b"
+    },
+    {
+      "path": "docs/ARCHITECTURE_AND_SCHEMA.md",
+      "size": 4422,
+      "sha256": "28448a4614ffc1f813db4db3c353403ffc981ad71cd4dfb086732433db66b246"
+    },
+    {
+      "path": "docs/CHANGELOG_DECISIONS.md",
+      "size": 980,
+      "sha256": "5537fdd6bf4c4ed640fd628b7c2458d5a0ac4df1858ca194b97f2bd3339307d4"
+    },
+    {
+      "path": "docs/CODEX_START_PROMPT.md",
+      "size": 6271,
+      "sha256": "8edef28416dcc5565b1e62aadd9f48ab0becbbb3e26a4b2f2c3e4142e0421b2f"
+    },
+    {
+      "path": "docs/PROJECT_HANDOFF.md",
+      "size": 7838,
+      "sha256": "6b44e7e5896216238239e01f750b8ef766301460a20a9f48e4d30098cddb5f04"
+    },
+    {
+      "path": "docs/ROADMAP_NEXT.md",
+      "size": 3397,
+      "sha256": "8e6b2241d4a78d03212a20876404a317b2077f6028435de45a189ee17c701dc2"
+    },
+    {
+      "path": "docs/RUNBOOK_FC_SHELL.md",
+      "size": 1642,
+      "sha256": "bfdba61467294ac4d9939f6e1d189def03f9c1b973c4684cb6cdfbd42e5f4e04"
+    },
+    {
+      "path": "docs/TEST_CHECKLIST.md",
+      "size": 1634,
+      "sha256": "c6c7236d02e79c6460acb5eb09b249dc478c583d2a90c01c11447a159de32ba6"
+    },
+    {
+      "path": "samples/ARLO_v5.4_MIB_diagnostic.txt",
+      "size": 1945,
+      "sha256": "b458d1dcb2144893c75d9c927f01395f4b9728a1f250aef6c659ba286db9633c"
+    },
+    {
+      "path": "samples/ARLO_v5.4_MIB_normalized.json",
+      "size": 1681895,
+      "sha256": "fd3cb645c27bc9c7c59fe8fa03745dee4852b23d500d3ba3a0d2f895708c7a10"
+    },
+    {
+      "path": "samples/ARLO_v5.4_original.json",
+      "size": 3229923,
+      "sha256": "98ab7bd8ccf4a8239b054d521c1ebba3bc7206913beb4202d38c42c7f5787d5e"
+    },
+    {
+      "path": "samples/ARLO_v5_4_view.png",
+      "size": 260397,
+      "sha256": "90ed8ed59a873db2ad41fae7df04eb90726d8ed0c3a82011c0a99dd52c6af840"
+    },
+    {
+      "path": "src/ChipCanvas_AI_v1.5_ARLO_MIB_VersionSafe.html",
+      "size": 594108,
+      "sha256": "01c7cb3d25800c7634676dc581fb2b79b4631627d082aae42d367739408a5488"
+    },
+    {
+      "path": "src/hier_def_to_chipcanvas_fast_v1_9.py",
+      "size": 30217,
+      "sha256": "e45e16bc6be7c20e4d272a15e8c4b6b68b21985a845fd133c1e443b8391e51fc"
+    },
+    {
+      "path": "src/make_chipcanvas_hier_json.csh",
+      "size": 1452,
+      "sha256": "a5bdd33381bc8c733a792091d4edf03dbff32b220f6388007f7e32cc2486c143"
+    },
+    {
+      "path": "src/make_chipcanvas_hier_json.sh",
+      "size": 1319,
+      "sha256": "ffe957ca0e290e95bf3c4d6c479d8c61c0b767c9a059a6178ade2a6033196e1a"
+    },
+    {
+      "path": "tests/SMOKE_TEST_RESULT.txt",
+      "size": 3018,
+      "sha256": "80e6c42b624428980daef39ae39a070fe1e41940f3f76ea31bc0d57a47c804d7"
+    },
+    {
+      "path": "tests/fixture_def/LEAF_L.def",
+      "size": 230,
+      "sha256": "510a07db5cb75a061bf3ee45078dded81edaba82b549f18f0fae00269550fedb"
+    },
+    {
+      "path": "tests/fixture_def/MIB_MASTER.def",
+      "size": 249,
+      "sha256": "b9479c377d4a92e17c6a25bd8371785aa19a7ff8ab462344a26535092225de2f"
+    },
+    {
+      "path": "tests/fixture_def/TOP_ORIENT_MIB.def",
+      "size": 1072,
+      "sha256": "a9c11252fb3396a3e2bec8a3f5935fb25362c269b1f0b95d9e029ec6543710ef"
+    },
+    {
+      "path": "tests/run_smoke_tests.py",
+      "size": 4004,
+      "sha256": "f1f8382575cb29c9cf8f6afd57e8e580913197df02f22706eeab20d9eae6652b"
+    }
+  ]
+}

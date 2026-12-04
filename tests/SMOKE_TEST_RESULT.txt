@@ -1,0 +1,58 @@
+PASS: parser py_compile
+PASS: fixture JSON created
+PASS: 8 top MIB instances retained
+PASS: hierarchyPath preserves instance segment: u_cluster/mib_N
+PASS: MIB metadata: u_cluster/mib_N
+PASS: MIB instanceCount=8: u_cluster/mib_N
+PASS: hierarchyPath preserves instance segment: u_cluster/mib_S
+PASS: MIB metadata: u_cluster/mib_S
+PASS: MIB instanceCount=8: u_cluster/mib_S
+PASS: hierarchyPath preserves instance segment: u_cluster/mib_FN
+PASS: MIB metadata: u_cluster/mib_FN
+PASS: MIB instanceCount=8: u_cluster/mib_FN
+PASS: hierarchyPath preserves instance segment: u_cluster/mib_FS
+PASS: MIB metadata: u_cluster/mib_FS
+PASS: MIB instanceCount=8: u_cluster/mib_FS
+PASS: hierarchyPath preserves instance segment: u_cluster/mib_W
+PASS: MIB metadata: u_cluster/mib_W
+PASS: MIB instanceCount=8: u_cluster/mib_W
+PASS: hierarchyPath preserves instance segment: u_cluster/mib_E
+PASS: MIB metadata: u_cluster/mib_E
+PASS: MIB instanceCount=8: u_cluster/mib_E
+PASS: hierarchyPath preserves instance segment: u_cluster/mib_FE
+PASS: MIB metadata: u_cluster/mib_FE
+PASS: MIB instanceCount=8: u_cluster/mib_FE
+PASS: hierarchyPath preserves instance segment: u_cluster/mib_FW
+PASS: MIB metadata: u_cluster/mib_FW
+PASS: MIB instanceCount=8: u_cluster/mib_FW
+PASS: DEF orientation mapping
+PASS: slash-containing instance name is not split
+PASS: viewer contains function placementMatrix
+PASS: viewer contains function sourceShapes
+PASS: viewer contains MIB recognition
+PASS: viewer contains toggleVersionLock
+PASS: viewer contains autoCheckpointBeforeOpen
+PASS: viewer contains exportVersionPack
+PASS: viewer contains importVersionPackRaw
+PASS: ARLO root
+PASS: ARLO root orientation
+PASS: ARLO has >1000 hierarchy nodes
+PASS: ARLO includes non-R0 orientations
+PASS: ARLO includes legacy offset-origin polygons
+
+All ChipCanvas smoke tests passed.
+ARLO nodes: 1166
+ARLO orientations: {'R0': 897, 'R180': 7, 'MY': 157, 'MX': 105}
+Legacy offset-origin candidates: 48
+
+STDERR:
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

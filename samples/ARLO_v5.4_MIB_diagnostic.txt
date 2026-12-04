@@ -1,0 +1,40 @@
+ARLO_v5.4 ChipCanvas diagnostic
+================================
+Nodes                         : 1166
+MIB groups (same-parent)      : 248
+MIB instances                 : 709
+Normalized polygon origins    : 48
+Orientation counts            : {'R0': 897, 'MY': 157, 'MX': 105, 'R180': 7}
+
+Largest inferred MIB groups
+---------------------------
+  40  compute_0/gmesh -> par_compute_tile
+  16  compute_0/gmesh -> par_crossing_tile_x46_y23456789
+  12  compute_0/gmesh -> par_tile_x01910_y345678
+   8  compute_0 -> par_pcie_complex_x16
+   7  compute_0 -> CMLMUX-ROUTING
+   6  compute_0/par_ddr_triple_complex_0 -> par_ddrctl
+   6  compute_0/par_ddr_triple_complex_2 -> par_ddrctl
+   6  compute_0/par_ddr_triple_complex_3 -> par_ddrctl
+   6  compute_0/par_ddr_triple_complex_5 -> par_ddrctl
+   4  compute_0 -> CORNER-420um
+   4  compute_0 -> par_ddr_triple_complex
+   4  compute_0/pcie_complex_p2/par_pcie_phy -> PMAx4
+   4  compute_0/pcie_complex_p2/par_pcie_phy/PMA0 -> TXRX
+   4  compute_0/pcie_complex_p2/par_pcie_phy/PMA1 -> TXRX
+   4  compute_0/pcie_complex_p2/par_pcie_phy/PMA3 -> TXRX
+   4  compute_0/pcie_complex_p2/par_pcie_phy/PMA2 -> TXRX
+   4  compute_0/pcie_complex_p3/par_pcie_phy -> PMAx4
+   4  compute_0/pcie_complex_p3/par_pcie_phy/PMA0 -> TXRX
+   4  compute_0/pcie_complex_p3/par_pcie_phy/PMA1 -> TXRX
+   4  compute_0/pcie_complex_p3/par_pcie_phy/PMA3 -> TXRX
+   4  compute_0/pcie_complex_p3/par_pcie_phy/PMA2 -> TXRX
+   4  compute_0/pcie_complex_p4/par_pcie_phy -> PMAx4
+   4  compute_0/pcie_complex_p4/par_pcie_phy/PMA0 -> TXRX
+   4  compute_0/pcie_complex_p4/par_pcie_phy/PMA1 -> TXRX
+   4  compute_0/pcie_complex_p4/par_pcie_phy/PMA3 -> TXRX
+   4  compute_0/pcie_complex_p4/par_pcie_phy/PMA2 -> TXRX
+   4  compute_0/pcie_complex_p6/par_pcie_phy -> PMAx4
+   4  compute_0/pcie_complex_p6/par_pcie_phy/PMA0 -> TXRX
+   4  compute_0/pcie_complex_p6/par_pcie_phy/PMA1 -> TXRX
+   4  compute_0/pcie_complex_p6/par_pcie_phy/PMA3 -> TXRX

@@ -1,0 +1,36 @@
+VERSION 5.8 ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN TOP_ORIENT_MIB ;
+UNITS DISTANCE MICRONS 1000 ;
+DIEAREA ( 0 0 ) ( 2400000 0 ) ( 2400000 1200000 ) ( 0 1200000 ) ;
+COMPONENTS 8 ;
+ - u_cluster/mib_N  MIB_MASTER + FIXED ( 100000 100000 ) N ;
+ - u_cluster/mib_S  MIB_MASTER + FIXED ( 600000 100000 ) S ;
+ - u_cluster/mib_FN MIB_MASTER + FIXED ( 1100000 100000 ) FN ;
+ - u_cluster/mib_FS MIB_MASTER + FIXED ( 1600000 100000 ) FS ;
+ - u_cluster/mib_W  MIB_MASTER + FIXED ( 100000 600000 ) W ;
+ - u_cluster/mib_E  MIB_MASTER + FIXED ( 600000 600000 ) E ;
+ - u_cluster/mib_FE MIB_MASTER + FIXED ( 1100000 600000 ) FE ;
+ - u_cluster/mib_FW MIB_MASTER + FIXED ( 1600000 600000 ) FW ;
+END COMPONENTS
+
+PINS 1 ;
+ - TOP_IO + NET net_top_io + DIRECTION INPUT + USE SIGNAL
+   + LAYER M10 ( 0 0 ) ( 1000 1000 )
+   + FIXED ( 0 500000 ) N ;
+END PINS
+
+NETS 3 ;
+ - net_mib_0_1
+   ( u_cluster/mib_N OUT )
+   ( u_cluster/mib_S IN ) ;
+ - net_mib_2_3
+   ( u_cluster/mib_FN OUT )
+   ( u_cluster/mib_FS IN ) ;
+ - net_top_io
+   ( PIN TOP_IO )
+   ( u_cluster/mib_N IO ) ;
+END NETS
+
+END DESIGN
